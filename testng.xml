@@ -1,0 +1,8 @@
+<suite name="Automation_Script_Project">
+
+<listeners><listener class-name="extent_listeners.Extent_listeners"/></listeners>
+<test name="Signup Test">
+<parameter name="browser" value="chrome"/>
+ <classes> <class name="Test.Signup_test"/> </classes> 
+ </test>
+ </suite>
